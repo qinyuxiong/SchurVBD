@@ -11,6 +11,8 @@ Example code for a single test scenario of
 
 A thin elastic plate is dropped onto two fixed cylinders. The prototype implements the solver on top of a standard VBD Gauss-Seidel step: an offline local Schur complement of the rest-shape connectivity prior, an online additive correction that reuses the force and Hessian already assembled by VBD, and the active contact fallback. A small OpenGL viewer displays the result.
 
+![Thin plate scene](thin_plate.png)
+
 
 ## Build
 
