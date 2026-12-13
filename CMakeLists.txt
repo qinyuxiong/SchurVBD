@@ -1,0 +1,20 @@
+cmake_minimum_required(VERSION 3.15)
+
+project(Evergreen VERSION 1.0.0 LANGUAGES CXX CUDA)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+set(CMAKE_CUDA_STANDARD 17)
+set(CMAKE_CUDA_STANDARD_REQUIRED ON)
+
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
+set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
+set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
+
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+set(SCHUR_EPSILON_D "0.05" CACHE STRING "Decay threshold epsilon_d of W(gamma) = gamma^2 / (gamma^2 + epsilon_d)")
+
+add_subdirectory(external/glad)
+add_subdirectory(src)
